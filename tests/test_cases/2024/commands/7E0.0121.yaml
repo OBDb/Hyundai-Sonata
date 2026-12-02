@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     MIL_DIST: 4141
   response: 7E8044121102D
+- expected_values:
+    MIL_DIST: 4153
+  response: '7E80441211039'
