@@ -5,3 +5,18 @@ test_cases:
   response: |-
     778100B62BC06B48000
     778216D00000000AAAA
+- expected_values:
+    SONATA_BRAKE_LIGHT: 37
+  response: |-
+    778100B62BC06B48000
+    778216D25000000AAAA
+- expected_values:
+    SONATA_BRAKE_LIGHT: 44
+  response: |-
+    778100B62BC06B48000
+    778216D2C000000AAAA
+- expected_values:
+    SONATA_BRAKE_LIGHT: 45
+  response: |-
+    778100B62BC06B48000
+    778216D2D000000AAAA
