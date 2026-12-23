@@ -1,6 +1,15 @@
 command_id: 7D6.7DE.2106|f=2015-
 test_cases:
 - expected_values:
+    SONATA_TP_1: 32.8
+    SONATA_TP_2: 32.6
+    SONATA_TT_1: 26
+    SONATA_TT_2: 26
+  response: |-
+    7DE10126106A9520000
+    7DE21A44C0000A55000
+    7DE2200A34C00003535
+- expected_values:
     SONATA_TT_1: 5
     SONATA_TT_2: 5
     SONATA_TT_3: 5

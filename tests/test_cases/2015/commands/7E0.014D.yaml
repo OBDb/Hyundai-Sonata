@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     MIL_TIME: 10
   response: 7E804414D000A
+- expected_values:
+    MIL_TIME: 64
+  response: 7E804414D0040
