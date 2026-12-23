@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     MIL_DIST: 9
   response: '7E80441210009'
+- expected_values:
+    MIL_DIST: 36
+  response: '7E80441210024'
